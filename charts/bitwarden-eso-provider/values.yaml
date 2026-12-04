@@ -11,7 +11,7 @@ image:
   # -- Overrides the image pullPolicy. Hint: set to Always if using latest tag
   pullPolicy: IfNotPresent
   # -- Overrides the image tag whose default is the chart appVersion.
-  tag: ""
+  tag: "@sha256:7b692ed57a6847ced0d8f25440c1f69adb73ac861e6536ab9a65d8c0983407af"
 
 imagePullSecrets: []
 # -- this overrides the name of the chart
