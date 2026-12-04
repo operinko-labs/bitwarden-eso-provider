@@ -34,7 +34,7 @@ Helm chart to use Bitwarden as a Provider for External Secrets Operator
 | fullnameOverride | string | `""` |  |
 | image.pullPolicy | string | `"IfNotPresent"` | Overrides the image pullPolicy. Hint: set to Always if using latest tag |
 | image.repository | string | `"harbor.vaderrp.com/operinko-labs/bweso"` | Overrides the image repository |
-| image.tag | string | `""` | Overrides the image tag whose default is the chart appVersion. |
+| image.tag | string | `"@sha256:7b692ed57a6847ced0d8f25440c1f69adb73ac861e6536ab9a65d8c0983407af"` | Overrides the image tag whose default is the chart appVersion. |
 | imagePullSecrets | list | `[]` |  |
 | livenessProbe | object | `{"failureThreshold":30,"initialDelaySeconds":20,"periodSeconds":10,"timeoutSeconds":1}` | The livenessProbe calls the `bw sync` command. |
 | livenessProbe.periodSeconds | int | `10` | The `periodSeconds` value controls how long to wait until next `bw sync` |
